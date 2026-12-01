@@ -1,3 +1,12 @@
+> [!WARNING]
+> **This plugin is no longer maintained and does not work.**
+> It uses the X (Twitter) API v1.1 `statuses/user_timeline` endpoint have been retired.
+> X no longeroffers a free API tier.
+>
+> If you still have it installed: remove `craft.ssTwitterFeed` from your templates,
+> then run `php craft plugin/uninstall ss-twitter-feed` and
+> `composer remove ssplugin/ss-twitter-feed`.
+
 # SS Twitter Feed plugin for Craft CMS 4.x
 
 Show Recent twitter timeline on your site. 
